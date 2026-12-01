@@ -119,6 +119,11 @@ the main model and Fable 5.2 used for the hardest kernel and numerical-debugging
 Code subscription, usage limits rather than dollars are the constraint. Ranges are order of
 magnitude.
 
+## Related notes
+
+- [Local AI speed outlook](notes/local-ai-speed-outlook.md): which hardware has both large memory
+  and high bandwidth, what it would take to run a coding MoE at 1000 tok/s, and whether to wait.
+
 ## Open questions
 
 - Does llama.cpp support the Qwen3.8 hybrid (full + Gated DeltaNet) architecture? (Path 2/3)
